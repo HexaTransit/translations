@@ -30,5 +30,11 @@
   "Tous": "Alle",
   "Toutes": "Alle",
   "imminent": "gleich",
-  "dans {n} min": "in {n} Min."
+  "dans {n} min": "in {n} Min.",
+  "Départ": "Start",
+  "Arrivée": "Ziel",
+  "Bus de remplacement": "Ersatzbus",
+  "Sélectionnez une station\npour voir les prochains passages": "Wähle eine Haltestelle,\num die nächsten Abfahrten zu sehen",
+  "Pour que le widget « Arrêt le plus proche » se mette à jour sans ouvrir l'app, HexaTransit a besoin de votre position \"Tout le temps\". Sans elle, il utilise votre dernière position connue.\n\nAppuyez sur Configurer, puis allez dans :\nAutorisations → Localisation → Autoriser tout le temps": "Damit sich das Widget „Nächstgelegene Haltestelle“ aktualisiert, ohne dass du die App öffnest, benötigt HexaTransit die Standortberechtigung „Immer zulassen“. Ohne sie verwendet das Widget deinen zuletzt bekannten Standort.\n\nTippe auf „Einrichten“ und gehe dann zu:\nBerechtigungen → Standort → Immer zulassen",
+  "Activez \"Toujours\" dans Paramètres > Applications > HexaTransit > Autorisations > Localisation.": "Aktiviere „Immer zulassen“ unter Einstellungen > Apps > HexaTransit > Berechtigungen > Standort."
 }
