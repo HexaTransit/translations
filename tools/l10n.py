@@ -66,9 +66,29 @@ def files():
     return source, others
 
 
+def check_comments(source):
+    """meta/comments.json : { "<texte français>": "<explication en anglais>" } (lu par le script du serveur Weblate)."""
+    path = ROOT / "meta" / "comments.json"
+    errors = []
+    if not path.exists():
+        return errors
+    try:
+        data = load(path)
+    except Exception as exc:
+        return [f"meta/comments.json: {exc}"]
+    for key, value in data.items():
+        if not isinstance(value, str) or not value.strip():
+            errors.append(f"meta/comments.json: commentaire vide ou invalide pour {key!r}")
+        elif len(value) > 500:
+            errors.append(f"meta/comments.json: commentaire trop long pour {key!r}")
+        if key not in source:
+            print(f"avertissement : meta/comments.json : clé absente de en.json : {key!r}")
+    return errors
+
+
 def check():
     source, others = files()
-    errors = []
+    errors = check_comments(source)
     for k, v in source.items():
         if not isinstance(v, str) or not v.strip():
             errors.append(f"en: valeur vide ou invalide pour {k!r}")
