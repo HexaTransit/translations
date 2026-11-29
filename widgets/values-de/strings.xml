@@ -1,3 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="widget_favorite_description">Zeigt die nächsten Abfahrten Ihrer Favoritenhaltestelle</string>
+    <string name="widget_nearest_description">Zeigt die nächsten Abfahrten der nächstgelegenen Haltestelle</string>
+    <string name="widget_favorite_title">Favoritenhaltestelle</string>
+    <string name="widget_nearest_title">Nächste Haltestelle</string>
+    <string name="widget_refresh">Aktualisieren</string>
+    <string name="widget_favorites_badge">FAVORITEN</string>
+    <string name="widget_nearby_badge">IN DER NÄHE</string>
+    <string name="widget_no_favorite">Keine Favoritenhaltestelle</string>
+    <string name="widget_no_location">Standort nicht verfügbar</string>
+    <string name="widget_updated">Aktualisiert %1$s</string>
+    <string name="widget_loading">Wird geladen…</string>
 </resources>
