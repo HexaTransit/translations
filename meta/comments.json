@@ -74,7 +74,6 @@
   "à {time}": "Time at which the departure alert will be sent. {time} is a clock time, for example 14:32.",
   "dans {h} h {m}": "Countdown before a departure longer than one hour. {h} is hours, {m} minutes (two digits), for example \"in 1 h 05\".",
   "minutes avant le passage": "Label under a selector of 1, 3, 5, 10, 15: how many minutes before the departure the alert is sent.",
-  "Affichée dans « Mes lignes »": "The followed line is shown in \"My lines\" on the home screen. Use the same translation as \"Mes lignes\".",
   "Bientôt": "Label on a country or network that is not available yet in the app. Keep it short.",
   "Pays": "Heading of the list of countries in search results (plural).",
   "Perturbées": "Filter chip that shows only the disrupted lines. Keep it short.",
@@ -87,5 +86,9 @@
   "Le {day}, de {from} à {to}": "Period of a disruption within one day. {day} is a date (for example 28/11), {from} and {to} are clock times.",
   "Jusqu'au {day} à {time}": "End of an ongoing disruption. {day} is a date (for example 28/11), {time} a clock time.",
   "Du {from} au {to}": "Period of a disruption over several days. {from} and {to} are dates (for example 28/11).",
-  "traduit à {percent} %": "Share of the app translated into a language, in the language picker. {percent} is a whole number from 0 to 100."
+  "traduit à {percent} %": "Share of the app translated into a language, in the language picker. {percent} is a whole number from 0 to 100.",
+  "Pour que le widget « {widget} » se mette à jour sans ouvrir l'app, HexaTransit a besoin de votre position \"Tout le temps\". Sans elle, il utilise votre dernière position connue.\n\nAppuyez sur {setup}, puis allez dans :\nAutorisations → Localisation → Autoriser tout le temps": "The words after the variables (Permissions, Location, Allow all the time, Apps) are the phone's own menu names: use the exact wording of the phone's settings in your language. {widget} is the name of the Android widget, translated separately as widget_nearest_title: keep both identical. {setup} is the translated label of the \"Set up\" button.",
+  "Activez \"Toujours\" dans {settings} > Applications > HexaTransit > Autorisations > Localisation.": "The words after the variables (Permissions, Location, Allow all the time, Apps) are the phone's own menu names: use the exact wording of the phone's settings in your language. {settings} is the translated label of \"Settings\".",
+  "Affichée dans « {my_lines} »": "The followed line is shown on the home screen. {my_lines} is the translated title of the \"My lines\" section.",
+  "Arrêt le plus proche": "Name of the Android home screen widget that shows the nearest stop. Translated separately as widget_nearest_title: keep both identical."
 }
