@@ -223,5 +223,6 @@
   "Du {from} au {to}": "From {from} to {to}",
   "Aucune perturbation": "No disruptions",
   "{n} perturbation en cours": "{n} ongoing disruption",
-  "{n} perturbations en cours": "{n} ongoing disruptions"
+  "{n} perturbations en cours": "{n} ongoing disruptions",
+  "traduit à {percent} %": "{percent}% translated"
 }
