@@ -29,3 +29,5 @@ alors une ligne à la table.
 ## À ne pas faire
 - Ne pas modifier `app/en.json` ni `widgets/values-en/strings.xml` ici : ils sont écrasés par la synchronisation.
 - Ne pas reformater les fichiers `<code>.json` à la main.
+
+Les langues publiées sont listées dans https://hexatransit.github.io/translations/languages.json
