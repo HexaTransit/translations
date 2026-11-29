@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Valeurs par défaut (français). La source des traductions Weblate est
+         values-en/strings.xml : tout nouveau texte s'ajoute dans les deux
+         fichiers. Voir assets/l10n/README.md. -->
+    <string name="app_name" translatable="false">HexaTransit</string>
+    <string name="widget_favorite_description">Affiche les prochains départs de votre arrêt favori</string>
+    <string name="widget_nearest_description">Affiche les prochains départs de l\'arrêt le plus proche</string>
+    <string name="widget_favorite_title">Arrêt favori</string>
+    <string name="widget_nearest_title">Arrêt le plus proche</string>
+    <string name="widget_refresh">Rafraîchir</string>
+    <string name="widget_favorites_badge">FAVORIS</string>
+    <string name="widget_nearby_badge">À PROXIMITÉ</string>
+    <string name="widget_no_favorite">Aucun arrêt favori</string>
+    <string name="widget_no_location">Localisation non disponible</string>
+    <string name="widget_updated">Mis à jour %1$s</string>
+    <string name="widget_loading">Chargement…</string>
+</resources>
