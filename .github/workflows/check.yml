@@ -1,0 +1,13 @@
+# Vérifie les fichiers de traduction sur chaque PR (dont celles de Weblate).
+name: check
+on:
+  pull_request:
+    paths: ["app/**", "tools/**"]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/l10n.py check

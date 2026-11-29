@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Widget description, shown in the phone's widget picker. -->
+    <string name="widget_favorite_description">Shows the next departures from your favourite stop</string>
+    <!-- Widget description, shown in the phone's widget picker. -->
+    <string name="widget_nearest_description">Shows the next departures from the nearest stop</string>
+    <!-- Widget name, shown in the phone's widget picker. Keep it short. -->
+    <string name="widget_favorite_title">Favourite stop</string>
+    <!-- Widget name, shown in the phone's widget picker. Keep it short. -->
+    <string name="widget_nearest_title">Nearest stop</string>
+    <!-- Description of the refresh icon button, read aloud by screen readers. -->
+    <string name="widget_refresh">Refresh</string>
+    <!-- Small label at the top of the widget, in capital letters. Very short. -->
+    <string name="widget_favorites_badge">FAVOURITES</string>
+    <!-- Small label at the top of the widget, in capital letters. Very short. -->
+    <string name="widget_nearby_badge">NEARBY</string>
+    <!-- Shown in the widget when the user has not saved any favourite stop yet. -->
+    <string name="widget_no_favorite">No favourite stop</string>
+    <!-- Shown in the widget when the phone's location cannot be read. -->
+    <string name="widget_no_location">Location unavailable</string>
+    <!-- %1$s is the time of the last update, for example 14:32. Do not remove or change it, but you can move it within the sentence. -->
+    <string name="widget_updated">Updated %1$s</string>
+    <!-- Shown while the departures are loading. -->
+    <string name="widget_loading">Loading…</string>
+</resources>
