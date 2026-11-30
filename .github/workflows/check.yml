@@ -1,8 +1,9 @@
-# Vérifie les fichiers de traduction sur chaque PR (dont celles de Weblate).
+# Vérifie les fichiers de traduction sur chaque PR (dont celles de Weblate),
+# puis fusionne automatiquement celles de Weblate si la vérification passe.
 name: check
 on:
   pull_request:
-    paths: ["app/**", "tools/**"]
+    paths: ["app/**", "widgets/**", "meta/**", "tools/**"]
 permissions:
   contents: read
 jobs:
@@ -11,3 +12,33 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 tools/l10n.py check
+
+  # PR de Weblate (branche « weblate » de ce dépôt, jamais d'un fork) :
+  # les traductions y sont déjà approuvées dans Weblate, la vérification
+  # ci-dessus suffit pour les publier.
+  automerge:
+    needs: check
+    if: >-
+      github.event.pull_request.head.ref == 'weblate' &&
+      github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    # Weblate peut pousser plusieurs fois de suite : une fusion à la fois
+    concurrency:
+      group: automerge-${{ github.event.pull_request.number }}
+      cancel-in-progress: true
+    permissions:
+      contents: write
+      pull-requests: write
+      actions: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      # --match-head-commit : seulement le commit vérifié, pas un plus récent
+      # poussé par Weblate entre-temps (sa propre vérification s'en charge)
+      - run: >-
+          gh pr merge "${{ github.event.pull_request.number }}" --merge
+          --match-head-commit "${{ github.event.pull_request.head.sha }}"
+      # Une fusion faite avec le jeton d'Actions ne déclenche pas les autres
+      # workflows : la publication sur GitHub Pages est lancée explicitement
+      - run: gh workflow run publish.yml --ref main

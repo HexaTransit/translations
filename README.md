@@ -14,6 +14,12 @@ Textes traduits de l'application HexaTransit. Les traductions se font sur
 
 Format de `app/*.json` : `{ "<texte français>": "<traduction>" }` (la clé est le texte français).
 
+## Fusion des PR de Weblate
+Le workflow `check` vérifie chaque PR (`python3 tools/l10n.py check` : paramètres `{nom}` de l'app,
+paramètres `%1$s`, apostrophes et XML des widgets). Les PR de Weblate (branche `weblate` de ce dépôt) sont
+ensuite **fusionnées automatiquement** si la vérification passe : les traductions y sont déjà approuvées
+dans Weblate. Une PR en échec reste ouverte : corriger la traduction dans Weblate, qui met la PR à jour.
+
 ## Publication
 À chaque fusion sur `main`, le workflow `publish` vérifie les fichiers puis publie sur GitHub Pages :
 - `languages.json` : liste des langues (nom, drapeau, progression, empreinte) ;

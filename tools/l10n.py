@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Outils du dépôt de traductions.
 
-  python3 tools/l10n.py check            vérifie les fichiers app/*.json (utilisé sur les PR)
+  python3 tools/l10n.py check            vérifie app/*.json et widgets/values-*/strings.xml (utilisé sur les PR)
   python3 tools/l10n.py build _site      prépare le site publié (fichiers + languages.json)
 
 Format de app/<code>.json : { "<texte français>": "<traduction>" }, comme app/en.json (la source).
@@ -86,9 +86,59 @@ def check_comments(source):
     return errors
 
 
+PRINTF = re.compile(r"%(?:\d+\$)?[sd]")
+# Apostrophe ou guillemet non échappé : refusé par la compilation Android (aapt2)
+UNESCAPED = re.compile(r"(?<!\\)['\"]")
+
+
+def widget_strings(path):
+    """{ name: texte } d'un widgets/values-<code>/strings.xml."""
+    import xml.etree.ElementTree as ET
+    root = ET.parse(path).getroot()
+    if root.tag != "resources":
+        raise ValueError("la racine doit être <resources>")
+    return {s.get("name"): "".join(s.itertext()) for s in root.iter("string")}
+
+
+def check_widgets():
+    """widgets/values-<code>/strings.xml : copiés tels quels dans la compilation
+    Android de l'app, ils doivent être des ressources Android valides.
+    values-en (source) et values-fr (texte d'origine) viennent de l'app."""
+    folder = ROOT / "widgets"
+    if not folder.exists():
+        return []
+    try:
+        source = widget_strings(folder / "values-en" / "strings.xml")
+    except Exception as exc:
+        return [f"widgets/values-en: {exc}"]
+    errors = []
+    for path in sorted(folder.glob("values-*/strings.xml")):
+        code = path.parent.name
+        if code in ("values-en", "values-fr"):
+            continue
+        try:
+            data = widget_strings(path)
+        except Exception as exc:                       # XML invalide
+            errors.append(f"widgets/{code}: {exc}")
+            continue
+        for name, value in data.items():
+            if not value.strip():
+                continue
+            if name not in source:
+                print(f"avertissement : widgets/{code} : clé inconnue (absente de values-en) : {name!r}")
+                continue
+            if sorted(PRINTF.findall(value)) != sorted(PRINTF.findall(source[name])):
+                errors.append(f"widgets/{code}: paramètres différents pour {name!r} : {value!r}")
+            if UNESCAPED.search(value):
+                errors.append(f"widgets/{code}: apostrophe ou guillemet non échappé (\\' ou \\\") pour {name!r} : {value!r}")
+            if value.startswith(("@", "?")):
+                errors.append(f"widgets/{code}: commence par @ ou ? (pris pour une référence Android) : {name!r}")
+    return errors
+
+
 def check():
     source, others = files()
-    errors = check_comments(source)
+    errors = check_comments(source) + check_widgets()
     for k, v in source.items():
         if not isinstance(v, str) or not v.strip():
             errors.append(f"en: valeur vide ou invalide pour {k!r}")
