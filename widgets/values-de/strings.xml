@@ -11,4 +11,19 @@
     <string name="widget_favorite_description">Zeigt die nächsten Abfahrten an deiner Lieblingshaltestelle</string>
     <string name="widget_nearest_description">Zeigt die nächsten Abfahrten an der nächstgelegenen Haltestelle.</string>
     <string name="widget_no_favorite">Keine Lieblingshaltestellen</string>
+    <string name="widget_trip_description">Zeigt die nächsten Abfahrten deiner favorisierten Verbindung, mit Verspätungen</string>
+    <string name="widget_alerts_description">Zeigt deine nächsten Abfahrts- und Ausstiegsalarme</string>
+    <string name="widget_alerts_title">Meine Alarme</string>
+    <string name="widget_trip_title">Favorisierte Verbindung</string>
+    <string name="widget_no_trip">Keine favorisierten Verbindungen</string>
+    <string name="widget_cancelled">Fällt aus</string>
+    <string name="widget_offline">Offline</string>
+    <string name="widget_on_time">Pünktlich</string>
+    <string name="widget_no_alerts">Keine geplanten Alarme</string>
+    <string name="widget_no_departure">Keine Abfahrten gefunden</string>
+    <string name="widget_leave_now">Jetzt losgehen</string>
+    <string name="widget_leave_in">Losgehen in</string>
+    <string name="widget_minutes">%1$d Min.</string>
+    <string name="widget_arrival">Ankunft um %1$s</string>
+    <string name="widget_scheduled">Planmäßig</string>
 </resources>
