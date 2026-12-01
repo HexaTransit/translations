@@ -180,5 +180,10 @@
   "Fond de carte indisponible hors connexion": "Message shown on the map when a vector map background cannot be loaded (offline, never loaded before). It retries automatically.",
   "Vectorielle : nette et fluide à tous les zooms, aux couleurs du thème": "Description of the OpenFreeMap option in the map background picker (vector map, theme-colored).",
   "Vectorielle et épurée : les lignes de transport ressortent": "Description of the OpenFreeMap Positron option (minimal vector map).",
-  "Photos aériennes, avec les noms des lieux": "Description of the Satellite option in the map background picker (aerial imagery with a place-name overlay)."
+  "Photos aériennes, avec les noms des lieux": "Description of the Satellite option in the map background picker (aerial imagery with a place-name overlay).",
+  "Compte": "Title of the optional account section in Settings (also used as the fallback name of a signed-in user with no name).",
+  "Donateur": "Badge shown on the account of a user who supports the project financially.",
+  "Contributeur": "Badge shown on the account of a user who contributes corrections to the app data.",
+  "Développeur": "Badge shown on the account of an app developer / administrator.",
+  "Supprimer": "Destructive confirm button of the \"Delete account?\" dialog."
 }
