@@ -164,5 +164,19 @@
   "Couleur de la ligne": "How live vehicles on the map are colored: with the color of their transit line. Shown in a short message when the user taps the vehicle color button.",
   "Temps réel": "How live vehicles on the map are colored: green on time, red late, grey when there is no real-time data.",
   "Type de véhicule": "How live vehicles on the map are colored: by vehicle type (bus, metro, tram, train...).",
-  "Couleur des véhicules : {mode}": "Tooltip and short message of the map button that cycles how vehicles are colored. {mode} is one of: line color, real time, vehicle type."
+  "Couleur des véhicules : {mode}": "Tooltip and short message of the map button that cycles how vehicles are colored. {mode} is one of: line color, real time, vehicle type.",
+  "Fond de carte": "Settings row and title of the picker for the map background (Google Maps or free OpenStreetMap-based tile maps).",
+  "par défaut": "Appended after 'Google Maps' in the map background picker: 'Google Maps · default'.",
+  "Les fonds libres sont téléchargés depuis leurs serveurs publics, avec les données © OpenStreetMap contributors. Le satellite et le relief ne sont proposés qu'avec Google Maps.": "Footnote of the map background picker.",
+  "Aux couleurs du thème, avec satellite et relief": "Description of the Google Maps option in the map background picker.",
+  "La carte collaborative et libre, très détaillée": "Description of the OpenStreetMap option.",
+  "OpenStreetMap avec les noms dans la langue locale": "Description of the OpenStreetMap France option (labels are shown in the local language of each place).",
+  "Carte topographique avec courbes de niveau": "Description of the OpenTopoMap option.",
+  "Pensée pour le vélo, avec pistes cyclables et arrêts de transport": "Description of the CyclOSM option in the map background picker (an OpenStreetMap style designed for cyclists).",
+  "Aux couleurs du thème": "Switch in the map background picker: recolor the free (OpenStreetMap-based) map tiles to match the app theme (tinted in light themes, inverted and tinted in dark themes).",
+  "Recolore les fonds libres selon le thème de l'appli": "Subtitle of the switch 'Aux couleurs du thème' in the map background picker.",
+  "Fond de carte indisponible hors connexion": "Message shown on the map when a vector map background cannot be loaded (offline, never loaded before). It retries automatically.",
+  "Vectorielle : nette et fluide à tous les zooms, aux couleurs du thème": "Description of the OpenFreeMap option in the map background picker (vector map, theme-colored).",
+  "Vectorielle et épurée : les lignes de transport ressortent": "Description of the OpenFreeMap Positron option (minimal vector map).",
+  "Photos aériennes, avec les noms des lieux": "Description of the Satellite option in the map background picker (aerial imagery with a place-name overlay)."
 }

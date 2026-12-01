@@ -256,5 +256,19 @@
   "Couleur de la ligne": "Line color",
   "Temps réel": "Real time",
   "Type de véhicule": "Vehicle type",
-  "Couleur des véhicules : {mode}": "Vehicle color: {mode}"
+  "Couleur des véhicules : {mode}": "Vehicle color: {mode}",
+  "Fond de carte": "Map background",
+  "par défaut": "default",
+  "Les fonds libres sont téléchargés depuis leurs serveurs publics, avec les données © OpenStreetMap contributors. Le satellite et le relief ne sont proposés qu'avec Google Maps.": "Open map backgrounds are downloaded from their public servers, with data © OpenStreetMap contributors. Satellite and terrain are only available with Google Maps.",
+  "Aux couleurs du thème, avec satellite et relief": "Matches the app theme, with satellite and terrain",
+  "La carte collaborative et libre, très détaillée": "The free, collaborative map, very detailed",
+  "OpenStreetMap avec les noms dans la langue locale": "OpenStreetMap with names in the local language",
+  "Carte topographique avec courbes de niveau": "Topographic map with contour lines",
+  "Pensée pour le vélo, avec pistes cyclables et arrêts de transport": "Made for cycling, with bike lanes and transit stops",
+  "Aux couleurs du thème": "Match the theme colors",
+  "Recolore les fonds libres selon le thème de l'appli": "Recolors the free map backgrounds to match the app theme",
+  "Fond de carte indisponible hors connexion": "Map background unavailable offline",
+  "Vectorielle : nette et fluide à tous les zooms, aux couleurs du thème": "Vector: sharp and smooth at every zoom, in your theme colors",
+  "Vectorielle et épurée : les lignes de transport ressortent": "Vector and minimal: transit lines stand out",
+  "Photos aériennes, avec les noms des lieux": "Aerial photos, with place names"
 }
