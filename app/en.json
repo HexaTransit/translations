@@ -290,5 +290,9 @@
   "Contributeur": "Contributor",
   "Développeur": "Developer",
   "Aucun compte Google n'a pu être choisi. Si l'accès est encore réservé à des testeurs, votre compte n'a peut-être pas été ajouté : contactez-nous.": "No Google account could be selected. If access is still limited to testers, your account may not have been added yet: please contact us.",
-  "Google a refusé cette connexion. Si l'accès est encore réservé à des testeurs, votre compte n'a peut-être pas été ajouté : contactez-nous.": "Google refused this sign-in. If access is still limited to testers, your account may not have been added yet: please contact us."
+  "Google a refusé cette connexion. Si l'accès est encore réservé à des testeurs, votre compte n'a peut-être pas été ajouté : contactez-nous.": "Google refused this sign-in. If access is still limited to testers, your account may not have been added yet: please contact us.",
+  "Vous ne serez plus notifié des alertes de cette ligne.": "You will no longer be notified of alerts on this line.",
+  "Vous serez notifié des nouvelles alertes de cette ligne.": "You will be notified of new alerts on this line.",
+  "Ne plus notifier les alertes de la ligne": "Stop notifying line alerts",
+  "Notifier les alertes de la ligne": "Notify line alerts"
 }
