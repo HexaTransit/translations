@@ -12,6 +12,12 @@
   "Toutes": "Filter chip that shows every line (no line selected). Keep it short.",
   "imminent": "Shown instead of a countdown when a vehicle departs in less than 1 minute. Keep it very short, like \"due\" or \"now\".",
   "dans {n} min": "Countdown before a departure. {n} is a number of minutes. Keep it short.",
+  "Mission {code}": "Alert notification: the mission code of a train, a short code that identifies the service pattern (for example NEMO or UPIR in the Paris region). {code} is that code; keep it as is.",
+  "Une notification quand une ligne suivie est perturbée ou qu'une course est annulée, même appli fermée.": "Help text under the switch that turns on notifications about disruptions on followed lines (favorite lines).",
+  "Perturbations des lignes suivies": "Name of the Android notification channel (shown in the system settings) for service disruptions and cancelled trips on the lines the user follows.",
+  "Retard de {n} min": "Line of a departure alert notification: how late the vehicle is. {n} is a number of minutes.",
+  "Départ à {time}": "Line of a departure alert notification: the departure time. {time} is a clock time like 08:15.",
+  "Course annulée": "Body of a notification warning that the trip the user set an alert for has been cancelled; the title is the line and direction.",
   "Alertes de descente": "Section listing the alerts that warn the user shortly before they arrive at the stop where they want to get off.",
   "{line} → {headsign}": "{line} is a line name (for example \"Line 4\") and {headsign} its destination. Usually kept as is.",
   "Passage à {stop} dans {n} min": "Notification text. {stop} is the stop where the user waits, {n} the number of minutes before the vehicle departs.",
@@ -134,5 +140,6 @@
   "Chargement...": "Shown while data is loading. Keep it short; the original uses an ellipsis character.",
   "Tous les départs": "Button label: show all the departures of a stop, not only the next ones.",
   "Aucun passage trouvé": "Message: no departure was found for this stop.",
-  "Rechercher une station…": "Placeholder of the stop search field. 'Station' also means a stop."
+  "Rechercher une station…": "Placeholder of the stop search field. 'Station' also means a stop.",
+  "{type} · {line}": "Title of a notification about a service disruption on a line the user follows. {type} is the kind of disruption (\"Interrompu\", \"Perturbé\", \"Travaux\" or \"Information\", translated separately) and {line} the line with its mode in front, for example \"Train suburbain B\". Example: \"Works · Bus 38\"."
 }

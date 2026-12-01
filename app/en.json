@@ -38,6 +38,7 @@
   "Horaires prévus (hors connexion)": "Scheduled times (offline)",
   "Alertes de passage": "Departure alerts",
   "Alertes de descente": "Get-off alerts",
+  "Course annulée": "Trip cancelled",
   "{line} → {headsign}": "{line} → {headsign}",
   "Passage à {stop} dans {n} min": "Departs from {stop} in {n} min",
   "Me prévenir avant le passage": "Notify me before departure",
@@ -225,5 +226,11 @@
   "Activez \"Toujours\" dans {settings} > Applications > HexaTransit > Autorisations > Localisation.": "Turn on \"Allow all the time\" in {settings} > Apps > HexaTransit > Permissions > Location.",
   "Pour que le widget « {widget} » se mette à jour sans ouvrir l'app, HexaTransit a besoin de votre position \"Tout le temps\". Sans elle, il utilise votre dernière position connue.\n\nAppuyez sur {setup}, puis allez dans :\nAutorisations → Localisation → Autoriser tout le temps": "For the \"{widget}\" widget to update without opening the app, HexaTransit needs your location \"All the time\". Without it, the widget uses your last known location.\n\nTap {setup}, then go to:\nPermissions → Location → Allow all the time",
   "Arrêt le plus proche": "Nearest stop",
-  "Affichée dans « {my_lines} »": "Shown in \"{my_lines}\""
+  "Affichée dans « {my_lines} »": "Shown in \"{my_lines}\"",
+  "Retard de {n} min": "{n} min late",
+  "Départ à {time}": "Departs at {time}",
+  "Mission {code}": "Mission {code}",
+  "Perturbations des lignes suivies": "Disruptions on followed lines",
+  "Une notification quand une ligne suivie est perturbée ou qu'une course est annulée, même appli fermée.": "A notification when a followed line is disrupted or a trip is cancelled, even when the app is closed.",
+  "{type} · {line}": "{type} · {line}"
 }
