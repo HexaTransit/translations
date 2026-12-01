@@ -270,5 +270,7 @@
   "Fond de carte indisponible hors connexion": "Map background unavailable offline",
   "Vectorielle : nette et fluide à tous les zooms, aux couleurs du thème": "Vector: sharp and smooth at every zoom, in your theme colors",
   "Vectorielle et épurée : les lignes de transport ressortent": "Vector and minimal: transit lines stand out",
-  "Photos aériennes, avec les noms des lieux": "Aerial photos, with place names"
+  "Photos aériennes, avec les noms des lieux": "Aerial photos, with place names",
+  "Quai {track}": "Bay {track}",
+  "quai {track}": "bay {track}"
 }
