@@ -22,4 +22,34 @@
     <string name="widget_updated">Updated %1$s</string>
     <!-- Shown while the departures are loading. -->
     <string name="widget_loading">Loading…</string>
+    <!-- Widget description, shown in the phone's widget picker. -->
+    <string name="widget_trip_description">Shows the next departures of your favourite journey, with delays</string>
+    <!-- Widget description, shown in the phone's widget picker. -->
+    <string name="widget_alerts_description">Shows your next departure and get-off alerts</string>
+    <!-- Widget name, shown in the phone's widget picker. Keep it short. -->
+    <string name="widget_trip_title">Favourite journey</string>
+    <!-- Widget name, shown in the phone's widget picker. Keep it short. -->
+    <string name="widget_alerts_title">My alerts</string>
+    <!-- Shown in the widget when the user has not saved any favourite journey yet. -->
+    <string name="widget_no_trip">No favourite journey</string>
+    <!-- Shown in the widget when no departure was found for the journey. -->
+    <string name="widget_no_departure">No departure found</string>
+    <!-- Shown in the widget when the user has no scheduled alert. -->
+    <string name="widget_no_alerts">No scheduled alert</string>
+    <!-- Status of a departure in the widget: the vehicle is cancelled. Very short. -->
+    <string name="widget_cancelled">Cancelled</string>
+    <!-- Status of a departure in the widget: no delay. Very short. -->
+    <string name="widget_on_time">On time</string>
+    <!-- Shown in the widget when the phone has no network: the times are the last known ones. Very short. -->
+    <string name="widget_offline">Offline</string>
+    <!-- Small caption above the big number of minutes in the journey widget ("Leave in" / "5 min"). Very short. -->
+    <string name="widget_leave_in">Leave in</string>
+    <!-- Big headline in the journey widget when the user should leave right now. Very short. -->
+    <string name="widget_leave_now">Leave now</string>
+    <!-- A number of minutes, e.g. "5 min". -->
+    <string name="widget_minutes">%1$d min</string>
+    <!-- Arrival time in the journey widget, e.g. "Arrival at 10:08 PM". -->
+    <string name="widget_arrival">Arrival at %1$s</string>
+    <!-- Status of a departure in the widget when the network gives no real-time data, so we do not know if it is on time. Short. -->
+    <string name="widget_scheduled">Scheduled time</string>
 </resources>

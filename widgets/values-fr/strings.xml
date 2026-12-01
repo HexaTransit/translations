@@ -15,4 +15,19 @@
     <string name="widget_no_location">Localisation non disponible</string>
     <string name="widget_updated">Mis à jour %1$s</string>
     <string name="widget_loading">Chargement…</string>
+    <string name="widget_trip_description">Affiche les prochains départs de votre trajet favori, avec les retards</string>
+    <string name="widget_alerts_description">Affiche vos prochaines alertes de départ et de descente</string>
+    <string name="widget_trip_title">Trajet favori</string>
+    <string name="widget_alerts_title">Mes alertes</string>
+    <string name="widget_no_trip">Aucun trajet favori</string>
+    <string name="widget_no_departure">Aucun départ trouvé</string>
+    <string name="widget_no_alerts">Aucune alerte programmée</string>
+    <string name="widget_cancelled">Supprimé</string>
+    <string name="widget_on_time">À l\'heure</string>
+    <string name="widget_offline">Hors ligne</string>
+    <string name="widget_leave_in">Partez dans</string>
+    <string name="widget_leave_now">Partez maintenant</string>
+    <string name="widget_minutes">%1$d min</string>
+    <string name="widget_arrival">Arrivée à %1$s</string>
+    <string name="widget_scheduled">Horaire théorique</string>
 </resources>

@@ -185,5 +185,15 @@
   "Donateur": "Badge shown on the account of a user who supports the project financially.",
   "Contributeur": "Badge shown on the account of a user who contributes corrections to the app data.",
   "Développeur": "Badge shown on the account of an app developer / administrator.",
-  "Supprimer": "Destructive confirm button of the \"Delete account?\" dialog."
+  "Supprimer": "Destructive confirm button of the \"Delete account?\" dialog.",
+  "Pars dans {min} min": "Title of a notification telling the user when to leave home to catch their first vehicle. {min} is the number of minutes left (a countdown is shown next to it).",
+  "Correspondance en danger": "Notification title: a delay means the user will probably miss their connection to the next vehicle.",
+  "Trajets suivis": "Name of the Android notification channel for followed journeys (departure reminders, missed connections).",
+  "Me prévenir du départ": "Tooltip of the bell button on an itinerary: turns on notifications for that journey.",
+  "Trajet supprimé": "Notification title: a vehicle of the followed journey was cancelled.",
+  "Partez maintenant": "Big headline on a favourite journey card: the user should leave right now to catch the next vehicle.",
+  "Me prévenir": "Button on a favourite journey card: turns on a notification telling the user when to leave.",
+  "Alerte active": "Same button once the notification is on (tap to turn it off).",
+  "{minutes} min en transport": "Title pill of the isochrone map: everything shown on the map can be reached within {minutes} minutes using public transport (then on foot).",
+  "Ma position": "Tooltip of the button that moves the isochrone starting point to the user's current GPS position."
 }
