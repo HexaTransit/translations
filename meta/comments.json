@@ -152,5 +152,17 @@
   "Minuit": "Name of a pure black color theme (saves battery on OLED screens).",
   "Sakura": "Name of a light color theme tinted pale pink (cherry blossom). Usually kept as 'Sakura'.",
   "Yozakura": "Name of a dark color theme tinted deep plum and pink: the night version of the 'Sakura' theme. Yozakura (夜桜) is the Japanese word for cherry blossoms at night; keep it as is or transliterate.",
-  "Clair": "Heading of the group of light color themes in the theme picker (the dark ones are under 'Sombre')."
+  "Clair": "Heading of the group of light color themes in the theme picker (the dark ones are under 'Sombre').",
+  "Calques": "Title of the map settings sheet and tooltip of the floating button that opens it (map type, vehicles, modes shown).",
+  "Satellite": "Map type: satellite imagery with labels.",
+  "Relief": "Map type: terrain / topographic map.",
+  "Plan": "Map type: the standard street map (as opposed to satellite or terrain).",
+  "Type de carte": "Heading in the map settings sheet: choice of the map background type.",
+  "Modes affichés": "Heading in the map settings sheet: which transport modes (trains, metro, tram, bus, other) are shown on the map.",
+  "Tout afficher": "Button that re-enables all transport modes in the map settings sheet.",
+  "Véhicules en direct": "Switch in the map settings sheet: show moving vehicles on the map in real time.",
+  "Couleur de la ligne": "How live vehicles on the map are colored: with the color of their transit line. Shown in a short message when the user taps the vehicle color button.",
+  "Temps réel": "How live vehicles on the map are colored: green on time, red late, grey when there is no real-time data.",
+  "Type de véhicule": "How live vehicles on the map are colored: by vehicle type (bus, metro, tram, train...).",
+  "Couleur des véhicules : {mode}": "Tooltip and short message of the map button that cycles how vehicles are colored. {mode} is one of: line color, real time, vehicle type."
 }

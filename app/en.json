@@ -244,5 +244,17 @@
   "Minuit": "Midnight",
   "Sakura": "Sakura",
   "Yozakura": "Yozakura",
-  "Clair": "Light"
+  "Clair": "Light",
+  "Calques": "Layers",
+  "Satellite": "Satellite",
+  "Relief": "Terrain",
+  "Plan": "Map",
+  "Type de carte": "Map type",
+  "Modes affichés": "Modes shown",
+  "Tout afficher": "Show all",
+  "Véhicules en direct": "Live vehicles",
+  "Couleur de la ligne": "Line color",
+  "Temps réel": "Real time",
+  "Type de véhicule": "Vehicle type",
+  "Couleur des véhicules : {mode}": "Vehicle color: {mode}"
 }
