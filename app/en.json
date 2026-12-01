@@ -232,5 +232,17 @@
   "Mission {code}": "Mission {code}",
   "Perturbations des lignes suivies": "Disruptions on followed lines",
   "Une notification quand une ligne suivie est perturbée ou qu'une course est annulée, même appli fermée.": "A notification when a followed line is disrupted or a trip is cancelled, even when the app is closed.",
-  "{type} · {line}": "{type} · {line}"
+  "{type} · {line}": "{type} · {line}",
+  "Thème": "Theme",
+  "Automatique": "Automatic",
+  "Suit le mode clair ou sombre du téléphone": "Follows the phone's light or dark mode",
+  "Menthe": "Mint",
+  "Ciel": "Sky",
+  "Sable": "Sand",
+  "Sombre": "Dark",
+  "Forêt": "Forest",
+  "Minuit": "Midnight",
+  "Sakura": "Sakura",
+  "Yozakura": "Yozakura",
+  "Clair": "Light"
 }
