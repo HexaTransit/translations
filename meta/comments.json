@@ -195,5 +195,6 @@
   "Me prévenir": "Button on a favourite journey card: turns on a notification telling the user when to leave.",
   "Alerte active": "Same button once the notification is on (tap to turn it off).",
   "{minutes} min en transport": "Title pill of the isochrone map: everything shown on the map can be reached within {minutes} minutes using public transport (then on foot).",
-  "Ma position": "Tooltip of the button that moves the isochrone starting point to the user's current GPS position."
+  "Ma position": "Tooltip of the button that moves the isochrone starting point to the user's current GPS position.",
+  "Arrêt touché": "Legend of the service updates map: a dot marks a stop or station affected by an alert (closed, not served) while the rest of the line runs normally."
 }
