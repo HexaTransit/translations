@@ -30,4 +30,9 @@
     <string name="widget_minutes">%1$d min</string>
     <string name="widget_arrival">Arrivée à %1$s</string>
     <string name="widget_scheduled">Horaire théorique</string>
+    <string name="widget_lines_title">Mes lignes</string>
+    <string name="widget_lines_description">Affiche les prochains passages de vos lignes favorites et leurs perturbations</string>
+    <string name="widget_no_lines">Aucune ligne favorite</string>
+    <string name="widget_disrupted">Perturbé</string>
+    <string name="widget_due">À l\'approche</string>
 </resources>

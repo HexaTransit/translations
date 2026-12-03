@@ -52,4 +52,12 @@
     <string name="widget_arrival">Arrival at %1$s</string>
     <!-- Status of a departure in the widget when the network gives no real-time data, so we do not know if it is on time. Short. -->
     <string name="widget_scheduled">Scheduled time</string>
+    <!-- Title of the "My lines" widget, which lists the user's favourite lines with their next departures. -->
+    <string name="widget_lines_title">My lines</string>
+    <string name="widget_lines_description">Shows the next departures of your favourite lines and their disruptions</string>
+    <string name="widget_no_lines">No favourite line</string>
+    <!-- Label next to a line in the widget when the line has a service disruption. Short. -->
+    <string name="widget_disrupted">Disrupted</string>
+    <!-- Next departure in less than a minute, in the "My lines" widget. Short. -->
+    <string name="widget_due">Due</string>
 </resources>
