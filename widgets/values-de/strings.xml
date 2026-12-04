@@ -26,4 +26,9 @@
     <string name="widget_minutes">%1$d Min.</string>
     <string name="widget_arrival">Ankunft um %1$s</string>
     <string name="widget_scheduled">Planmäßig</string>
+    <string name="widget_lines_title">Meine Linien</string>
+    <string name="widget_lines_description">Zeigt die nächsten Abfahrten und Störungen deiner Lieblingslinien</string>
+    <string name="widget_due">Sofort</string>
+    <string name="widget_disrupted">Eingeschränkt</string>
+    <string name="widget_no_lines">Keine Lieblingslinien</string>
 </resources>
