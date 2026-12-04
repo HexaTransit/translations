@@ -444,5 +444,8 @@
   "{n} ligne": "{n} line",
   "{n} lignes": "{n} lines",
   "{n} mode": "{n} mode",
-  "{n} modes": "{n} modes"
+  "{n} modes": "{n} modes",
+  "Sur la carte": "On the map",
+  "Tracés des lignes": "Line routes",
+  "Visibles en zoomant sur un quartier": "Visible when zoomed in on a neighbourhood"
 }
