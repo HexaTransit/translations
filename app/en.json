@@ -447,5 +447,7 @@
   "{n} modes": "{n} modes",
   "Sur la carte": "On the map",
   "Tracés des lignes": "Line routes",
-  "Visibles en zoomant sur un quartier": "Visible when zoomed in on a neighbourhood"
+  "Visibles en zoomant sur un quartier": "Visible when zoomed in on a neighbourhood",
+  "Effet verre liquide": "Liquid glass effect",
+  "Barre de navigation, boutons et recherche de la carte en verre transparent. Peut ralentir les téléphones modestes.": "Navigation bar, map buttons and search bar in translucent glass. May slow down low-end phones."
 }
