@@ -431,7 +431,6 @@
   "Suivre le téléphone": "Follow the phone",
   "{light} le jour, {dark} la nuit": "{light} by day, {dark} at night",
   "Type de carte et modes affichés": "Map type and shown modes",
-  "Alertes et notifications": "Alerts and notifications",
   "Demander": "Ask",
   "{n} min": "{n} min",
   "Aucune ligne suivie": "No followed line",
@@ -449,5 +448,11 @@
   "Tracés des lignes": "Line routes",
   "Visibles en zoomant sur un quartier": "Visible when zoomed in on a neighbourhood",
   "Effet verre liquide": "Liquid glass effect",
-  "Barre de navigation, boutons et recherche de la carte en verre transparent. Peut ralentir les téléphones modestes.": "Navigation bar, map buttons and search bar in translucent glass. May slow down low-end phones."
+  "Barre de navigation, boutons et recherche de la carte en verre transparent. Peut ralentir les téléphones modestes.": "Navigation bar, map buttons and search bar in translucent glass. May slow down low-end phones.",
+  "Langue et heure": "Language and time",
+  "Alertes de trajet": "Trip alerts",
+  "Suivi des lignes": "Followed lines",
+  "Alertes et notifications": "Alerts and notifications",
+  "{n} ligne suivie": "{n} followed line",
+  "{n} lignes suivies": "{n} followed lines"
 }
