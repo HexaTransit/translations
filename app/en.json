@@ -648,5 +648,9 @@
   "Lancez le trajet pour donner votre avis.": "Start the journey to give your opinion.",
   "Station ou adresse…": "Station or address…",
   "Arrêts près de {place}": "Stops near {place}",
-  "Impossible de charger les arrêts": "Unable to load stops"
+  "Impossible de charger les arrêts": "Unable to load stops",
+  "Noms des arrêts": "Stop names",
+  "En alphabet latin quand le réseau les publie": "In the Latin alphabet when the network publishes them",
+  "D'origine": "Original",
+  "Latins": "Latin"
 }

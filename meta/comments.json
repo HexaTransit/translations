@@ -1,4 +1,6 @@
 {
+  "Latins": "Setting for stop names: show them in the Latin alphabet",
+  "D'origine": "Setting for stop names: keep them as published by the network (local script)",
   "Sur la carte": "Section title in the map \"Layers\" sheet, above the switch that shows the lines' paths on the home map.",
   "Tracés des lignes": "Switch in the map \"Layers\" sheet: draws the path of every transit line (bus, metro, train...) on the home map, in the line's colour.",
   "Trafic": "Bottom navigation tab that opens service status (disruptions) for transit lines. Not road traffic. Keep it very short.",
