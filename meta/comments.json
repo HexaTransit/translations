@@ -285,5 +285,16 @@
   "Signalements à confirmer": "Android notification channel name: questions asking whether a report is still true.",
   "validé par la modération": "Shown on a report that a moderator restored and approved; community votes no longer hide it.",
   "Identifiant ou raison": "Placeholder of the moderation log search box: start of an ID, or a word from the reason.",
-  "par {who}": "Moderation log line: who did the action. {who} is a short ID or a nickname."
+  "par {who}": "Moderation log line: who did the action. {who} is a short ID or a nickname.",
+  "Votre position semble simulée. Désactivez les applications de fausse position.": "Error shown when the phone reports its location as coming from a mock-location app.",
+  "Votre position est trop ancienne. Réessayez dans un instant.": "Error shown when the GPS fix is too old to be trusted.",
+  "Votre trajet n'est pas encore enregistré. Réessayez dans un instant.": "Error shown when the journey has not yet been declared to the server.",
+  "Ce trajet est terminé : relancez-le pour signaler.": "Error: the declared journey has ended; reporting needs a journey in progress.",
+  "Ce lieu ne fait pas partie de votre trajet.": "Error: the reported stop or line is not part of the user's declared journey.",
+  "Ce trajet n'a pas pu être enregistré.": "Error: the server refused to register the journey.",
+  "Seul un développeur peut augmenter une réputation.": "Moderation error: only developers may raise a user's reputation.",
+  "Vous ne pouvez pas modifier votre propre compte.": "Moderation error: cannot change own account reputation.",
+  "Les comptes de modérateur et de développeur ne se modifient pas ici.": "Moderation error: moderator and developer accounts are protected.",
+  "Vous ne pouvez pas rétablir vos propres signalements.": "Moderation error: a moderator cannot restore their own reports.",
+  "Lancez le trajet pour donner votre avis.": "Hint under a report previewed on the itinerary map: voting is only possible once the journey is started."
 }

@@ -635,5 +635,16 @@
   "Nommer modérateur": "Make moderator",
   "validé par la modération": "approved by moderation",
   "Identifiant ou raison": "ID or reason",
-  "Aucune action trouvée.": "No actions found."
+  "Aucune action trouvée.": "No actions found.",
+  "Votre position semble simulée. Désactivez les applications de fausse position.": "Your location looks mocked. Turn off any fake-location apps.",
+  "Votre position est trop ancienne. Réessayez dans un instant.": "Your location is too old. Try again in a moment.",
+  "Votre trajet n'est pas encore enregistré. Réessayez dans un instant.": "Your journey is not registered yet. Try again in a moment.",
+  "Ce trajet est terminé : relancez-le pour signaler.": "This journey is over: start it again to report.",
+  "Ce lieu ne fait pas partie de votre trajet.": "This place is not part of your journey.",
+  "Ce trajet n'a pas pu être enregistré.": "This journey could not be registered.",
+  "Seul un développeur peut augmenter une réputation.": "Only a developer can raise a reputation.",
+  "Vous ne pouvez pas modifier votre propre compte.": "You can't edit your own account.",
+  "Les comptes de modérateur et de développeur ne se modifient pas ici.": "Moderator and developer accounts can't be edited here.",
+  "Vous ne pouvez pas rétablir vos propres signalements.": "You can't restore your own reports.",
+  "Lancez le trajet pour donner votre avis.": "Start the journey to give your opinion."
 }
