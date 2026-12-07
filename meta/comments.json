@@ -270,5 +270,20 @@
   "Heure de pointe": "Achievement name (your reports confirmed by many people): rush hour, when everyone is there.",
   "Chef de gare": "Achievement name (reaching a given level): the station master.",
   "Toujours là ?": "Question shown during a journey when the user passes near a community report (e.g. a broken lift). Answered with 'Still true' / 'No longer true'.",
-  "Signaler un problème": "Button on the in-progress journey screen that opens the form to report a problem on the line or at a stop."
+  "Signaler un problème": "Button on the in-progress journey screen that opens the form to report a problem on the line or at a stop.",
+  "Avis": "Moderation screen: the confirm / deny votes that community members gave on a report (plural, not 'opinions').",
+  "Actifs": "Moderation filter chip: reports that are currently visible to everybody.",
+  "Contestés": "Moderation filter chip: reports that received both confirmations and denials.",
+  "Masqués": "Moderation filter chip: reports hidden by moderation or refuted by the community.",
+  "Masquer": "Moderation button: hides a community report from everybody. Not 'mask'.",
+  "Rétablir": "Moderation button: makes a hidden community report visible again.",
+  "Suspendu": "Badge on an account whose reports are suspended because too many were judged false.",
+  "Banni": "Badge on an account that is banned from the service.",
+  "Nommer modérateur": "Developer tool: gives the moderator role to an account.",
+  "Suspendre ses signalements": "Moderation button: stops this account from posting reports (its reputation is lowered).",
+  "Modération et outils": "Account screen entry, shown only to moderators and developers.",
+  "Signalements à confirmer": "Android notification channel name: questions asking whether a report is still true.",
+  "validé par la modération": "Shown on a report that a moderator restored and approved; community votes no longer hide it.",
+  "Identifiant ou raison": "Placeholder of the moderation log search box: start of an ID, or a word from the reason.",
+  "par {who}": "Moderation log line: who did the action. {who} is a short ID or a nickname."
 }
