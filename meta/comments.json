@@ -143,7 +143,6 @@
   "Chargement...": "Shown while data is loading. Keep it short; the original uses an ellipsis character.",
   "Tous les départs": "Button label: show all the departures of a stop, not only the next ones.",
   "Aucun passage trouvé": "Message: no departure was found for this stop.",
-  "Rechercher une station…": "Placeholder of the stop search field. 'Station' also means a stop.",
   "{type} · {line}": "Title of a notification about a service disruption on a line the user follows. {type} is the kind of disruption (\"Interrompu\", \"Perturbé\", \"Travaux\" or \"Information\", translated separately) and {line} the line with its mode in front, for example \"Train suburbain B\". Example: \"Works · Bus 38\".",
   "Thème": "Settings row and title of the picker for the app's color theme (light/dark palettes).",
   "Automatique": "Theme choice: follow the phone's light/dark setting.",

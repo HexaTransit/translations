@@ -19,7 +19,6 @@
   "Localisation en arrière-plan": "Background location",
   "Prochains Départs": "Next departures",
   "Prochains départs": "Next departures",
-  "Rechercher une station…": "Search for a station…",
   "Retirer des favoris": "Remove from favourites",
   "Ajouter aux favoris": "Add to favourites",
   "Arrivées": "Arrivals",
@@ -646,5 +645,8 @@
   "Vous ne pouvez pas modifier votre propre compte.": "You can't edit your own account.",
   "Les comptes de modérateur et de développeur ne se modifient pas ici.": "Moderator and developer accounts can't be edited here.",
   "Vous ne pouvez pas rétablir vos propres signalements.": "You can't restore your own reports.",
-  "Lancez le trajet pour donner votre avis.": "Start the journey to give your opinion."
+  "Lancez le trajet pour donner votre avis.": "Start the journey to give your opinion.",
+  "Station ou adresse…": "Station or address…",
+  "Arrêts près de {place}": "Stops near {place}",
+  "Impossible de charger les arrêts": "Unable to load stops"
 }
