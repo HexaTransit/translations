@@ -242,5 +242,9 @@
   "Demander": "Settings, get-off alert: segment meaning 'always ask how many minutes before'. Very short.",
   "Vérifier": "Settings, About: button that checks for an app update.",
   "Tester": "Settings: button that sends a test notification.",
-  "tous les modes": "Settings summary of the map: every transport mode is shown, e.g. 'Map · all modes'."
+  "tous les modes": "Settings summary of the map: every transport mode is shown, e.g. 'Map · all modes'.",
+  "Traduire": "Button in a service disruption card: translates the operator's message (e.g. Japanese) into the app language, on the device.",
+  "Voir l'original": "Button shown after translating a disruption message: switches back to the operator's original text.",
+  "Traduction…": "Button label while the translation (or its language model) is being prepared.",
+  "Traduction impossible, réessayer": "Button label when translating a disruption message failed (e.g. language model could not be downloaded). Tapping retries."
 }

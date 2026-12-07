@@ -454,5 +454,9 @@
   "Suivi des lignes": "Followed lines",
   "Alertes et notifications": "Alerts and notifications",
   "{n} ligne suivie": "{n} followed line",
-  "{n} lignes suivies": "{n} followed lines"
+  "{n} lignes suivies": "{n} followed lines",
+  "Traduction…": "Translating…",
+  "Traduction impossible, réessayer": "Translation failed, try again",
+  "Voir l'original": "Show original",
+  "Traduire": "Translate"
 }
