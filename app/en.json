@@ -713,5 +713,9 @@
   "Plan de ligne": "Line map",
   "{n} bus": "{n} bus",
   "Plan partiel : seulement les environs.": "Partial map: nearby stops only.",
-  "Certains trains continuent après {name}": "Some trains continue after {name}"
+  "Certains trains continuent après {name}": "Some trains continue after {name}",
+  "Plan de la ligne": "Line map",
+  "Vous êtes ici": "You are here",
+  "Aucun départ prochain.": "No upcoming departures.",
+  "Station consultée": "Selected station"
 }
