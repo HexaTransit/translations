@@ -5,7 +5,7 @@
   "Tracés des lignes": "Switch in the map \"Layers\" sheet: draws the path of every transit line (bus, metro, train...) on the home map, in the line's colour.",
   "Trafic": "Bottom navigation tab that opens service status (disruptions) for transit lines. Not road traffic. Keep it very short.",
   "Retirer": "Confirm button of the dialog \"Stop following this line?\": removes the line from \"My lines\".",
-  "Effacer": "Tooltip of the button that clears the text of a search field.",
+  "Effacer": "Dialog button: delete the travel stats",
   "Maintenant": "Tooltip of the button that resets the departure board to the current time.",
   "Plus tard": "Button that dismisses the background location dialog for now (the user is asked again later).",
   "Configurer": "Button that opens the phone's app settings so the user can allow background location.",
@@ -297,5 +297,15 @@
   "Vous ne pouvez pas modifier votre propre compte.": "Moderation error: cannot change own account reputation.",
   "Les comptes de modérateur et de développeur ne se modifient pas ici.": "Moderation error: moderator and developer accounts are protected.",
   "Vous ne pouvez pas rétablir vos propres signalements.": "Moderation error: a moderator cannot restore their own reports.",
-  "Lancez le trajet pour donner votre avis.": "Hint under a report previewed on the itinerary map: voting is only possible once the journey is started."
+  "Lancez le trajet pour donner votre avis.": "Hint under a report previewed on the itinerary map: voting is only possible once the journey is started.",
+  "Libre-service": "Journey planner filter chip: use shared bikes and scooters",
+  "Louer": "Button opening the bike/scooter rental app",
+  "Y aller": "Button: plan a trip to this airport or station",
+  "Vers le centre": "Button: plan a trip from this airport or station to the city centre",
+  "Trajets": "Stats label: number of trips",
+  "Pas encore parti": "Live trip sharing page, read by a relative: describes what the traveller (third person) is doing",
+  "Roule vers {stop}": "Live trip sharing page, read by a relative: describes what the traveller (third person) is doing",
+  "Marche vers {stop}": "Live trip sharing page, read by a relative: describes what the traveller (third person) is doing",
+  "Attend {line} à {stop}": "Live trip sharing page, read by a relative: describes what the traveller (third person) is doing",
+  "Dans {line}, descend à {stop}": "Live trip sharing page, read by a relative: describes what the traveller (third person) is doing"
 }
