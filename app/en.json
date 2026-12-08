@@ -679,7 +679,6 @@
   "Envoyer le lien à nouveau": "Send the link again",
   "Arrêter le partage": "Stop sharing",
   "Partager mon trajet en direct ?": "Share my trip live?",
-  "Toute personne qui a le lien verra votre position, votre destination et votre heure d'arrivée. Le partage s'arrête si vous fermez cette page avant d'arriver.": "Anyone with the link will see your location, destination and arrival time. Sharing stops if you close this page before arriving.",
   "Partager": "Share",
   "Partage impossible pour le moment.": "Sharing is not possible right now.",
   "Roulez jusqu'à {stop}": "Ride to {stop}",
@@ -718,5 +717,6 @@
   "Vous êtes ici": "You are here",
   "Aucun départ prochain.": "No upcoming departures.",
   "Station consultée": "Selected station",
-  "Prochain arrêt : {name}": "Next stop: {name}"
+  "Prochain arrêt : {name}": "Next stop: {name}",
+  "Toute personne qui a le lien verra votre position, votre destination et votre heure d'arrivée. Le partage s'arrête si vous terminez le trajet avant d'arriver.": "Anyone with the link will see your location, destination and arrival time. Sharing stops if you end the journey before arriving."
 }
