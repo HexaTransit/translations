@@ -307,5 +307,8 @@
   "Roule vers {stop}": "Live trip sharing page, read by a relative: describes what the traveller (third person) is doing",
   "Marche vers {stop}": "Live trip sharing page, read by a relative: describes what the traveller (third person) is doing",
   "Attend {line} à {stop}": "Live trip sharing page, read by a relative: describes what the traveller (third person) is doing",
-  "Dans {line}, descend à {stop}": "Live trip sharing page, read by a relative: describes what the traveller (third person) is doing"
+  "Dans {line}, descend à {stop}": "Live trip sharing page, read by a relative: describes what the traveller (third person) is doing",
+  "Maison": "Saved place in the Route tab: the user's home",
+  "Travail": "Saved place in the Route tab: the user's workplace",
+  "Récents": "Section title in the Route tab: recently searched journeys"
 }

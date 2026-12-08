@@ -718,5 +718,11 @@
   "Aucun départ prochain.": "No upcoming departures.",
   "Station consultée": "Selected station",
   "Prochain arrêt : {name}": "Next stop: {name}",
-  "Toute personne qui a le lien verra votre position, votre destination et votre heure d'arrivée. Le partage s'arrête si vous terminez le trajet avant d'arriver.": "Anyone with the link will see your location, destination and arrival time. Sharing stops if you end the journey before arriving."
+  "Toute personne qui a le lien verra votre position, votre destination et votre heure d'arrivée. Le partage s'arrête si vous terminez le trajet avant d'arriver.": "Anyone with the link will see your location, destination and arrival time. Sharing stops if you end the journey before arriving.",
+  "Ajouter une adresse": "Add an address",
+  "Modifier": "Edit",
+  "Où allez-vous ?": "Where to?",
+  "Maison": "Home",
+  "Travail": "Work",
+  "Récents": "Recent"
 }
