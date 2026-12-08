@@ -717,5 +717,6 @@
   "Plan de la ligne": "Line map",
   "Vous êtes ici": "You are here",
   "Aucun départ prochain.": "No upcoming departures.",
-  "Station consultée": "Selected station"
+  "Station consultée": "Selected station",
+  "Prochain arrêt : {name}": "Next stop: {name}"
 }
