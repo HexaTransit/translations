@@ -724,5 +724,14 @@
   "Où allez-vous ?": "Where to?",
   "Maison": "Home",
   "Travail": "Work",
-  "Récents": "Recent"
+  "Récents": "Recent",
+  "Point de départ": "Starting point",
+  "Correspondance menacée à {stop} ({line})": "Connection at risk at {stop} ({line})",
+  "{n} min d'attente": "{n} min wait",
+  "Descente voie {track}": "Get off at platform {track}",
+  "{n} autre arrêt": "{n} more stop",
+  "{n} autres arrêts": "{n} more stops",
+  "Voir tout le trajet": "Show the whole trip",
+  "Me localiser": "Locate me",
+  "Agrandir la carte": "Expand map"
 }
