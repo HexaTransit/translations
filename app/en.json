@@ -733,5 +733,9 @@
   "{n} autres arrêts": "{n} more stops",
   "Voir tout le trajet": "Show the whole trip",
   "Me localiser": "Locate me",
-  "Agrandir la carte": "Expand map"
+  "Agrandir la carte": "Expand map",
+  "Simuler le déplacement": "Simulate movement",
+  "Rien n'est envoyé au serveur": "Nothing is sent to the server",
+  "Reprendre": "Resume",
+  "Pause": "Pause"
 }
