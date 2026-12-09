@@ -740,5 +740,6 @@
   "Pause": "Pause",
   "Terminer le trajet ?": "Finish the journey?",
   "Étape suivante": "Next step",
-  "Agrandir cette image": "Enlarge this image"
+  "Agrandir cette image": "Enlarge this image",
+  "Chargement des correspondances…": "Loading connections…"
 }
